@@ -1,0 +1,29 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  color: red;
+  font-weight: bold;
+}
+
+.search-bar {
+  width: 300px;
+  padding: 5px;
+}
+
+.search-btn {
+  margin-left: 5px;
+  padding: 5px 10px;
+}
+
+.profile-btn {
+  border: none;
+  background: none;
+  font-size: 20px;
+}
